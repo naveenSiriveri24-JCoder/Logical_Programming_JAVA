@@ -1,0 +1,23 @@
+package com;
+
+public class DataTypes {
+	public static void main(String[] args) {
+		
+		String name = "Naveen";
+		
+		int age = 26;
+		
+		float height = 5.10f;
+		
+		boolean isEmployed = true;
+		
+		char grade = 'A';
+		
+		System.out.println("Name : "+name);
+		System.out.println("Age : "+age);
+		System.out.println("Height : "+height);
+		System.out.println("IsEmployed : "+isEmployed);
+		System.out.println("Grade : "+grade);
+	}
+	
+}
